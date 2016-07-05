@@ -1,4 +1,4 @@
-### dev: instructions for installing the 7.2 version of jwt
+### deprecated with the new LTS: dev: instructions for installing the 7.2 version of jwt
 
 1. >cabal install jwt
 2. find the cabal packages directory on your system (on linux: hidden folder .cabal in home, on windows: `userdir`\AppData\cabal)
